@@ -21,5 +21,9 @@ Variant: 3
 
 ## Part C — Support messages
 
-1. My estimate of macro-F1, and how I got it:
-2. The words my model relies on most for each topic, and what that told me:
+1. Macro-F1 was 0.821 on 320 held-out messages. I kept 20% of each topic for validation and trained the TF-IDF and logistic regression pipeline on the rest.
+2. Account: profile and my profile point to profile changes.
+   - Billing: payment, month, and price point to charges and payments.
+   - Device: router, SIM, and the router point to equipment and setup.
+   - Network: signal, keeps dropping, and signal keeps point to connection problems.
+   - Common words like to and the also had high weights. The topic-specific terms are easier to interpret.
