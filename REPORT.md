@@ -1,13 +1,13 @@
 # Task 6 report
 
-Student ID:
-Variant:
+Student ID: 24072463
+Variant: 3
 
 ## Part A — Who will leave?
 
-1. Columns used, and every column left out with its reason:
-2. My estimate of precision at 10 %, and how I got it:
-3. One limit of my model:
+1. I used city, plan, contract, age, tenure_months, monthly_fee_tg, data_used_gb, support_calls_90d, late_payments_12m, outages_90d. I excluded customer_id because it identifies the customer, churned because it is the target, and days_since_last_login because the training value can include activity after the June snapshot.
+2. Precision at 10% was 0.533. I held out 20% with stratification, trained on the other 80%, then found 64 actual churners among the 120 highest validation scores.
+3. The validation data comes from June, so the score may change if customer behavior differs in September.
 
 ## Part B — Customer types, and records to check
 
