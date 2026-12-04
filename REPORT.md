@@ -11,9 +11,13 @@ Variant: 3
 
 ## Part B — Customer types, and records to check
 
-1. What I did to the columns before clustering, and why:
-2. How I chose the number of groups, and one line per group:
-3. How I decided which records are suspicious:
+1. I excluded customer_id and account_number. I standardized the five spending and usage features so their units would not dominate the distances.
+2. I compared K-means with 2 to 8 groups. Four groups gave the highest silhouette score of 0.545.
+   - Segment 0 has low spending and low usage.
+   - Segment 1 uses the most mobile data.
+   - Segment 2 has the most roaming days and top-ups.
+   - Segment 3 spends the most time on calls.
+3. I used Isolation Forest on the standardized features and selected the 40 customers with the highest anomaly scores.
 
 ## Part C — Support messages
 
