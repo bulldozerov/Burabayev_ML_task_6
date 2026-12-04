@@ -1,6 +1,6 @@
 # Task 6 report
 
-Student ID: 24072463
+My student ID (s-ka): 24072463
 Variant: 3
 
 ## Part A
